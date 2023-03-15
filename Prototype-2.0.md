@@ -1,0 +1,1 @@
+![](https://geobox-infrastruktur.de/wp-content/uploads/2022/11/Hofbox-II-400x230.png)
