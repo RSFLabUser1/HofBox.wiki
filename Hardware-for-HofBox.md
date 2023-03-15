@@ -1,0 +1,1 @@
+![Raspberry Pi 4 4GB RAM](https://geobox-infrastruktur.de/wp-content/uploads/2022/11/Hofbox-225x300.jpg)
